@@ -1,0 +1,17 @@
+{
+  "name": "Monopolist",
+  "short_name": "Monopolist",
+  "description": "Pick an industry, build an empire and crush every rival in this monopoly business sim.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#070b0f",
+  "theme_color": "#0f171e",
+  "categories": ["games", "business"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "monopolist",
+  "version": "1.0.0",
+  "description": "Pick an industry, build an empire and crush every rival in this monopoly business sim.",
+  "main": "electron.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder"
+  },
+  "devDependencies": {
+    "electron": "33.2.1",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "com.monopolist.game",
+    "productName": "Monopolist",
+    "directories": { "output": "dist" },
+    "files": ["*.html", "*.js", "*.css", "*.png", "manifest.webmanifest", "!server.py", "!service-worker.js"],
+    "icon": "icon-512.png",
+    "linux": { "target": ["AppImage"], "category": "Game" },
+    "win": { "target": ["nsis", "portable"] },
+    "mac": { "target": ["dmg"], "category": "public.app-category.games" }
+  }
+}

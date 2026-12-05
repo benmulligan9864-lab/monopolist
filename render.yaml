@@ -1,0 +1,20 @@
+# Render blueprint: runs the game website AND the multiplayer server from one link.
+# On Render: New → Blueprint → pick this GitHub repo.
+services:
+  - type: web
+    name: monopolist
+    runtime: python
+    plan: free
+    buildCommand: echo "nothing to install"
+    startCommand: python3 server.py
+    healthCheckPath: /api/health
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+    # The free plan forgets the leaderboard when the server restarts.
+    # To keep it, switch to a paid plan and uncomment these lines (like StockForge):
+    # disk:
+    #   name: monopolist-data
+    #   mountPath: /var/data
+    #   sizeGB: 1
+    # and add an env var DATA_PATH = /var/data/monopolist.json

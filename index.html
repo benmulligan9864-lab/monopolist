@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Monopolist</title>
+  <meta name="description" content="Pick an industry, build an empire and crush every rival in this monopoly business sim.">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
+  <meta name="theme-color" content="#0f171e">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Monopolist">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Fredoka:wght@400;600;700&family=Josefin+Sans:wght@400;600;700&family=Limelight&family=Nunito:wght@400;600;700;800&family=Old+Standard+TT:wght@400;700&family=Orbitron:wght@500;700;900&family=Playfair+Display:wght@700;900&family=Righteous&family=Courier+Prime&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-era="gilded">
+  <div id="setup" hidden></div>
+
+  <div id="app" hidden>
+    <header id="topbar"></header>
+    <div id="ticker"></div>
+    <div class="layout">
+      <nav id="nav"></nav>
+      <main id="main"></main>
+    </div>
+  </div>
+
+  <div id="modal" class="modal-wrap" hidden></div>
+  <div id="toasts"></div>
+  <div id="tutorial" hidden></div>
+
+  <!-- data -->
+  <script src="config.js"></script>
+  <script src="util.js"></script>
+  <script src="sound.js"></script>
+  <script src="cities.js"></script>
+  <script src="industries.js"></script>
+  <script src="event-list.js"></script>
+  <!-- engine -->
+  <script src="company.js"></script>
+  <script src="market.js"></script>
+  <script src="rivals.js"></script>
+  <script src="government.js"></script>
+  <script src="life.js"></script>
+  <script src="events.js"></script>
+  <script src="game.js"></script>
+  <!-- interface -->
+  <script src="charts.js"></script>
+  <script src="map.js"></script>
+  <script src="ui.js"></script>
+  <script src="online.js"></script>
+  <script src="save.js"></script>
+  <script src="tutorial.js"></script>
+  <script src="app.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
